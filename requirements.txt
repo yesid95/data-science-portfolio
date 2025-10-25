@@ -1,0 +1,15 @@
+# Librerías necesarias para el portafolio de proyectos de ciencia de datos
+
+pandas
+numpy
+matplotlib
+seaborn
+textblob
+vaderSentiment
+scikit-learn
+tensorflow
+keras
+opencv-python
+jupyter
+notebook
+wordcloud

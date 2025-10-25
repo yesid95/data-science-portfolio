@@ -1,0 +1,17 @@
+name: data-science-portfolio
+channels:
+  - defaults
+dependencies:
+  - python=3.8
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - textblob
+  - vaderSentiment
+  - scikit-learn
+  - jupyter
+  - ipykernel
+  - pip
+  - pip:
+      - wordcloud
