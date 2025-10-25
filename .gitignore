@@ -33,10 +33,19 @@ wheels/
 .venv
 env/
 venv/
+.venv/
 
-# IDEs
-.vscode/
+# IDEs - Parcial para VS Code
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+# Mantener extensions.json para recomendar extensiones
 .idea/
+*.swp
+*.swo
+
+# Python version file
+.python-version
 
 # OS generated files
 .DS_Store
@@ -48,3 +57,7 @@ Thumbs.db
 *.json
 data/
 datasets/
+
+# Requirements completo (muy largo, usar requirements.txt principal)
+requirements-full.txt
+requirements_temp.txt
