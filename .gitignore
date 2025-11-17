@@ -58,6 +58,18 @@ Thumbs.db
 data/
 datasets/
 
+# Machine Learning models and processed data
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.npy
+*.npz
+models/
+*/data/processed/
+*/data/raw/*.csv
+*/data/raw/*.json
+
 # Requirements completo (muy largo, usar requirements.txt principal)
 requirements-full.txt
 requirements_temp.txt
